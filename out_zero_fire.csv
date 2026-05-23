@@ -1,0 +1,10 @@
+Store,Campaign,MinSub,SlotsAssigned,TotalOrders,Eligible,MktDriven,EligibleMktDriven,MktAttrOrders,MktAttrSales,MktAttrSpend,FireRate%,Reason
+10164,TODC-10164-$10,10.0,1,0,0,0,0,0.0,0.0,0.0,,NO ELIGIBLE ORDERS (no customers crossed Min Subtotal in tagged slots)
+10164,TODC-10164-$15,15.0,1,0,0,0,0,0.0,0.0,0.0,,NO ELIGIBLE ORDERS (no customers crossed Min Subtotal in tagged slots)
+10164,TODC-10164-$20,20.0,2,5,0,0,0,0.0,0.0,0.0,,NO ELIGIBLE ORDERS (no customers crossed Min Subtotal in tagged slots)
+10720,TODC-10720-$10,10.0,1,0,0,0,0,0.0,0.0,0.0,,NO ELIGIBLE ORDERS (no customers crossed Min Subtotal in tagged slots)
+10720,TODC-10720-$20,20.0,1,0,0,0,0,0.0,0.0,0.0,,NO ELIGIBLE ORDERS (no customers crossed Min Subtotal in tagged slots)
+4041,TODC-4041-$10,10.0,1,0,0,0,0,0.0,0.0,0.0,,NO ELIGIBLE ORDERS (no customers crossed Min Subtotal in tagged slots)
+4041,TODC-4041-$15,15.0,1,0,0,0,0,0.0,0.0,0.0,,NO ELIGIBLE ORDERS (no customers crossed Min Subtotal in tagged slots)
+5293,TODC-5293-$15,15.0,1,0,0,0,0,0.0,0.0,0.0,,NO ELIGIBLE ORDERS (no customers crossed Min Subtotal in tagged slots)
+5293,TODC-5293-$5,5.0,2,0,0,0,0,0.0,0.0,0.0,,NO ELIGIBLE ORDERS (no customers crossed Min Subtotal in tagged slots)
